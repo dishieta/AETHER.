@@ -1,0 +1,702 @@
+.aether-navbar {
+    background-color: black;
+    padding: 20px 5%;
+}
+
+.navbar-brand {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: white;
+}
+
+.navbar-brand span {
+    color: #829BCB;
+}
+
+.aether-navbar .nav-link {
+    color: #AAB7D0;
+    font-size: 14px;
+    margin-left: 25px;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+.aether-navbar .nav-link:hover {
+    color: white;
+}
+.aether-navbar .nav-link.active {
+    color: #829BCB;
+}
+
+.hero-section {
+    background-color: black;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    color: white;
+    overflow: hidden;
+}
+
+.hero-section .container-fluid {
+    padding: 60px 5%;
+}
+
+.hero-content {
+    padding: 30px;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    font-weight: 700;
+}
+
+.hero-content p {
+    color: #AAB7D0;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.hero-content p:first-child {
+    color: #829BCB;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #829BCB;
+    color: #05070D;
+    padding: 13px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-top: 15px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.hero-btn:hover {
+    background-color: #AAB7D0;
+    color: #05070D;
+    transform: translateY(-3px);
+}
+
+
+.explorer-section {
+    background-color: black;
+    color: white;
+    min-height: 100vh;
+    padding: 70px 5%;
+}
+
+.explorer-heading {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.explorer-heading>p:first-child,
+.planet-category>p:first-child {
+    color: #829BCB;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.explorer-heading h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.explorer-heading p {
+    color: #AAB7D0;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.explorer-heading span {
+    color: #829BCB;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.planet-category {
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+
+.planet-category h2 {
+    font-size: 32px;
+    font-weight: 600;
+    margin: 12px 0;
+}
+
+.planet-category>p {
+    color: #AAB7D0;
+    max-width: 750px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.explorer-heading>p:first-child,
+.planet-category>p:first-child {
+    color: #829BCB;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.planet-card {
+    height: 100%;
+    background: linear-gradient(145deg, #111B2C, #080D17);
+    border: 1px solid #26344A;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.planet-card:hover {
+    transform: translateY(-8px);
+    border-color: #829BCB;
+    box-shadow: 0 10px 30px rgba(80, 120, 190, 0.15);
+}
+
+.planet-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.planet-card:hover img {
+    transform: scale(1.05);
+}
+
+.planet-card h3 {
+    color: white;
+    font-size: 23px;
+    font-weight: 600;
+    margin: 18px 15px 8px;
+}
+
+.planet-card p {
+    color: #AAB7D0;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0 15px 18px;
+    flex-grow: 1;
+}
+
+.planet-btn {
+    background-color: transparent;
+    color: #AAB7D0;
+    border: 1px solid #526887;
+    border-radius: 5px;
+    padding: 9px 15px;
+    font-size: 13px;
+    margin: 0 15px 18px;
+    align-self: flex-start;
+    transition: all 0.3s ease;
+}
+
+.planet-btn:hover {
+    background-color: #829BCB;
+    color: #05070D;
+    border-color: #829BCB;
+}
+
+.archive-section {
+    background-color: black;
+    color: white;
+    min-height: 100vh;
+    padding: 70px 5%;
+}
+
+.archive-heading {
+    text-align: center;
+    margin-bottom: 90px;
+}
+
+.archive-heading>p:first-child {
+    color: #829BCB;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.archive-heading h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.archive-heading p {
+    color: #AAB7D0;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.archive-category {
+    margin-bottom: 100px;
+}
+
+.archive-category h2 {
+    color: white;
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.archive-category>p {
+    color: #AAB7D0;
+    max-width: 750px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.archive-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(145deg, #111B2C, #080D17);
+    border: 1px solid #26344A;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.archive-card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.archive-card:hover {
+    transform: translateY(-8px);
+    border-color: #829BCB;
+    box-shadow: 0 10px 30px rgba(80, 120, 190, 0.15);
+}
+
+.archive-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.archive-card:hover img {
+    transform: scale(1.05);
+}
+
+.archive-card-content {
+    padding: 20px;
+}
+
+.archive-card-content h3 {
+    color: white;
+    font-size: 21px;
+    font-weight: 600;
+    margin: 0px 15px 18px;
+}
+
+.archive-card-content p {
+    color: #AAB7D0;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0px 15px 18px;
+}
+
+.missions-section {
+    background-color: black;
+    color: white;
+    min-height: 100vh;
+    padding: 70px 5%;
+}
+
+.missions-heading {
+    text-align: center;
+    margin-bottom: 90px;
+}
+
+.missions-heading>p:first-child {
+    color: #829BCB;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.missions-heading h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.missions-heading p {
+    color: #AAB7D0;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.featured-mission {
+    background: linear-gradient(145deg, #111B2C, #080D17);
+    border: 1px solid #26344A;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 100px;
+}
+
+.featured-mission img {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.featured-content {
+    padding: 35px;
+}
+
+.featured-content>p:first-child {
+    color: #829BCB;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin: 18px 15px 8px;
+}
+
+.featured-content h2 {
+    color: white;
+    font-size: 32px;
+    font-weight: 600;
+    margin: 18px 15px 8px;
+}
+
+.featured-content p {
+    color: #AAB7D0;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 18px 15px 8px;
+}
+
+.mission-category {
+    margin-bottom: 100px;
+}
+
+.mission-category h2 {
+    color: white;
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.mission-category>p {
+    color: #AAB7D0;
+    max-width: 750px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.mission-card {
+    height: 100%;
+    background: linear-gradient(145deg, #111B2C, #080D17);
+    border: 1px solid #26344A;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.mission-card:hover {
+    transform: translateY(-8px);
+    border-color: #829BCB;
+    box-shadow: 0 10px 30px rgba(80, 120, 190, 0.15);
+}
+
+.mission-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.mission-card:hover img {
+    transform: scale(1.05);
+}
+
+.mission-card-content {
+    padding: 20px;
+}
+
+.mission-card-content h3 {
+    color: white;
+    font-size: 21px;
+    font-weight: 600;
+    margin: 0px 15px 18px;
+}
+
+.mission-card-content p {
+    color: #AAB7D0;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0px 15px 18px;
+}
+
+.observatory-section {
+    background-color: black;
+    color: white;
+    min-height: 100vh;
+    padding: 70px 5%;
+}
+
+.observatory-heading {
+    text-align: center;
+    margin-bottom: 90px;
+}
+
+.observatory-heading>p:first-child {
+    color: #829BCB;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.observatory-heading h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.observatory-heading p {
+    color: #AAB7D0;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.apod-section {
+    background: linear-gradient(145deg, #111B2C, #080D17);
+    border: 1px solid #26344A;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 100px;
+}
+
+.apod-section img {
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+    object-fit: cover;
+    display: block;
+}
+
+.apod-content {
+    padding: 35px;
+}
+
+.apod-content>p:first-child {
+    color: #829BCB;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin: 18px 15px 8px;
+}
+
+.apod-content h2 {
+    color: white;
+    font-size: 32px;
+    font-weight: 600;
+    margin: 18px 15px 8px;
+}
+
+.apod-content p {
+    color: #AAB7D0;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 18px 15px 8px;
+}
+
+.observatory-category {
+    margin-bottom: 100px;
+}
+
+.observatory-category>p:first-child {
+    color: #829BCB;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.observatory-category h2 {
+    color: white;
+    font-size: 32px;
+    font-weight: 600;
+    margin: 12px 0;
+}
+
+.observatory-category>p {
+    color: #AAB7D0;
+    max-width: 750px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.observation-card {
+    height: 100%;
+    background: linear-gradient(145deg, #111B2C, #080D17);
+    border: 1px solid #26344A;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.observation-card:hover {
+    transform: translateY(-8px);
+    border-color: #829BCB;
+    box-shadow: 0 10px 30px rgba(80, 120, 190, 0.15);
+    cursor: pointer;
+}
+
+.observation-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.observation-card:hover img {
+    transform: scale(1.05);
+}
+
+.observation-card-content {
+    padding: 20px;
+}
+
+.observation-card-content h3 {
+    color: white;
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.observation-card-content p {
+    color: #AAB7D0;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+.asteroid-section {
+    background: linear-gradient(145deg, #111B2C, #080D17);
+    border: 1px solid #26344A;
+    border-radius: 14px;
+    padding: 30px;
+}
+
+.asteroid-card {
+    height: 100%;
+    background-color: #0B1220;
+    border: 1px solid #26344A;
+    border-radius: 10px;
+    padding: 25px;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.asteroid-card:hover {
+    border-color: #829BCB;
+    transform: translateY(-5px);
+}
+
+.asteroid-card h3 {
+    color: white;
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.asteroid-card h4 {
+    color: #829BCB;
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.asteroid-card p {
+    color: #AAB7D0;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+.modal-content {
+    background: linear-gradient(145deg, #111B2C, #080D17);
+    border: 1px solid #26344A;
+    border-radius: 14px;
+    color: white;
+}
+
+.modal-header {
+    border-bottom: 1px solid #26344A;
+}
+
+.modal-title {
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.modal-body {
+    color: #AAB7D0;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.modal-header .btn-close {
+    filter: invert(1);
+}
+
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    border: 1px solid #829BCB;
+    border-radius: 50%;
+    background-color: #111B2C;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    display: none;
+    z-index: 1000;
+    transition: background-color 0.3s ease;
+}
+
+#backToTop:hover {
+    background-color: #26344A;
+}
+
+.apod-section {
+    padding: 25px;
+    background: linear-gradient(145deg, #111B2C, #080D17);
+    border: 1px solid #26344A;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 100px;
+}
+
+.apod-content {
+    padding: 25px;
+}
