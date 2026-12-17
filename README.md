@@ -55,6 +55,6 @@ Asteroids-NeoWs: https://cneos.jpl.nasa.gov/
 [![Architecture diagram of dishieta/aether.](https://gitdiagram.com/dishieta/aether./diagram.png)](https://gitdiagram.com/dishieta/aether.?utm_source=readme&utm_medium=picture)
 
 ## How to Run
-Live Website: https://dishieta.github.io/AETHER./
-Locally: Download or clone the repository and open index.html in a web browser.
-Using VS Code: Open the project folder and run index.html using Live Server.
+1. Live Website: https://dishieta.github.io/AETHER./
+2. Locally: Download or clone the repository and open index.html in a web browser.
+3. Using VS Code: Open the project folder and run index.html using Live Server.
