@@ -48,13 +48,13 @@ Astronomical images and information.
 Used for version control and project hosting.
 
 ## APIs Used
-APOD: https://science.nasa.gov/apod/
+APOD: https://science.nasa.gov/apod/  
 Asteroids-NeoWs: https://cneos.jpl.nasa.gov/
 
 ## Project Structure
 [![Architecture diagram of dishieta/aether.](https://gitdiagram.com/dishieta/aether./diagram.png)](https://gitdiagram.com/dishieta/aether.?utm_source=readme&utm_medium=picture)
 
 ## How to Run
-OPTION 1: Live Website: https://dishieta.github.io/AETHER./
-OPTION 2: Locally: Download or clone the repository and open index.html in a web browser.
+OPTION 1: Live Website: https://dishieta.github.io/AETHER./  
+OPTION 2: Locally: Download or clone the repository and open index.html in a web browser.  
 OPTION 3: Using VS Code: Open the project folder and run index.html using Live Server.
